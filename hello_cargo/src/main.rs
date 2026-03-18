@@ -1,3 +1,5 @@
+mod code;
+
 fn main() {
-    println!("Hello, world!");
+    code::sumofnumber::main();
 }
