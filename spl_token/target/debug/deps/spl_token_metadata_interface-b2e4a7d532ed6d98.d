@@ -1,0 +1,8 @@
+C:\Users\Karthick DJ\OneDrive\Desktop\Rust\spl_token\target\debug\deps\spl_token_metadata_interface-b2e4a7d532ed6d98.d: C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\lib.rs C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\error.rs C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\instruction.rs C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\state.rs
+
+C:\Users\Karthick DJ\OneDrive\Desktop\Rust\spl_token\target\debug\deps\libspl_token_metadata_interface-b2e4a7d532ed6d98.rmeta: C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\lib.rs C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\error.rs C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\instruction.rs C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\state.rs
+
+C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\lib.rs:
+C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\error.rs:
+C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\instruction.rs:
+C:\Users\Karthick\ DJ\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spl-token-metadata-interface-0.2.0\src\state.rs:
